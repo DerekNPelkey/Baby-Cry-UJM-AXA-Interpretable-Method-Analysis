@@ -69,3 +69,7 @@ Classifiers/       trainclassifiers.py, plotresults.py, gridsearch.py, sequencem
 Regression/        trainregressors.py, growthbeyondweight.py
 BabyCryData/       put metadata.csv (and optionally audio/) here
 ```
+
+## License
+
+GNU General Public License v2.0; see [LICENSE](LICENSE).
