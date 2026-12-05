@@ -1,0 +1,14 @@
+# Dataset (download separately, see README)
+BabyCryData/*
+!BabyCryData/README.md
+
+# Generated results: every script writes here and regenerates them
+**/output/
+**/output_*/
+*.parquet
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
